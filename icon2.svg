@@ -1,0 +1,45 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'>
+  <defs>
+    <linearGradient id='bg' x1='0' y1='0' x2='0.5' y2='1'>
+      <stop offset='0%' stop-color='#0D9488'/>
+      <stop offset='100%' stop-color='#064E3B'/>
+    </linearGradient>
+    <linearGradient id='glow' x1='0.5' y1='0' x2='0.5' y2='1'>
+      <stop offset='0%' stop-color='#6EE7B7'/>
+      <stop offset='100%' stop-color='#10B981'/>
+    </linearGradient>
+    <radialGradient id='light' cx='0.3' cy='0.3' r='0.7'>
+      <stop offset='0%' stop-color='rgba(255,255,255,0.15)'/>
+      <stop offset='100%' stop-color='rgba(255,255,255,0)'/>
+    </radialGradient>
+  </defs>
+  <rect width='512' height='512' rx='112' fill='url(#bg)'/>
+  <rect width='512' height='512' rx='112' fill='url(#light)'/>
+  
+  <!-- Person silhouette sitting with good posture -->
+  <!-- Head -->
+  <circle cx='256' cy='135' r='38' fill='url(#glow)'/>
+  <!-- Neck -->
+  <rect x='248' y='173' width='16' height='22' rx='8' fill='url(#glow)'/>
+  <!-- Torso - straight back -->
+  <path d='M228 195 L284 195 L278 310 L234 310 Z' fill='url(#glow)' rx='4'/>
+  <!-- Arms -->
+  <path d='M228 210 Q195 230 200 280' stroke='url(#glow)' stroke-width='14' stroke-linecap='round' fill='none'/>
+  <path d='M284 210 Q317 230 312 280' stroke='url(#glow)' stroke-width='14' stroke-linecap='round' fill='none'/>
+  <!-- Legs -->
+  <path d='M234 310 Q220 350 200 385' stroke='url(#glow)' stroke-width='16' stroke-linecap='round' fill='none'/>
+  <path d='M278 310 Q292 350 312 385' stroke='url(#glow)' stroke-width='16' stroke-linecap='round' fill='none'/>
+  
+  <!-- Posture line (vertical green line showing alignment) -->
+  <line x1='256' y1='90' x2='256' y2='320' stroke='#34D399' stroke-width='2' stroke-dasharray='8 4' opacity='0.6'/>
+  
+  <!-- Checkmark badge -->
+  <circle cx='370' cy='140' r='42' fill='#10B981'/>
+  <path d='M350 140 L365 155 L392 125' stroke='white' stroke-width='8' stroke-linecap='round' stroke-linejoin='round' fill='none'/>
+  
+  <!-- Bottom text area -->
+  <rect x='130' y='400' width='252' height='40' rx='20' fill='rgba(16,185,129,0.2)'/>
+  <!-- F G letters approximated with paths -->
+  <path d='M165 412 L165 430 M165 412 L185 412 M165 421 L180 421' stroke='white' stroke-width='3' stroke-linecap='round' fill='none'/>
+  <path d='M200 430 Q200 412 210 412 L225 412 M200 430 Q200 425 210 425 L220 425 M200 430 L225 430' stroke='white' stroke-width='3' stroke-linecap='round' fill='none'/>
+</svg>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "731041636859",
+    "project_id": "tof-camera-and-app",
+    "storage_bucket": "tof-camera-and-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:731041636859:android:940b94ed0c92c1e2e3ab5e",
+        "android_client_info": {
+          "package_name": "tof.camera.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPtZFHvSoNC5Oc2rwxAu7SiMq35JLEFBg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

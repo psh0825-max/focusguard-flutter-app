@@ -1,0 +1,40 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'>
+  <defs>
+    <linearGradient id='bg' x1='0' y1='0' x2='0.5' y2='1'>
+      <stop offset='0%' stop-color='#0D9488'/>
+      <stop offset='100%' stop-color='#064E3B'/>
+    </linearGradient>
+    <linearGradient id='glow' x1='0.5' y1='0' x2='0.5' y2='1'>
+      <stop offset='0%' stop-color='#6EE7B7'/>
+      <stop offset='100%' stop-color='#10B981'/>
+    </linearGradient>
+    <radialGradient id='light' cx='0.3' cy='0.3' r='0.7'>
+      <stop offset='0%' stop-color='rgba(255,255,255,0.12)'/>
+      <stop offset='100%' stop-color='rgba(255,255,255,0)'/>
+    </radialGradient>
+  </defs>
+  <rect width='512' height='512' rx='112' fill='url(#bg)'/>
+  <rect width='512' height='512' rx='112' fill='url(#light)'/>
+  
+  <!-- Person with good posture (sitting) -->
+  <!-- Head -->
+  <circle cx='256' cy='130' r='42' fill='url(#glow)'/>
+  <!-- Neck -->
+  <rect x='246' y='172' width='20' height='25' rx='10' fill='url(#glow)'/>
+  <!-- Torso -->
+  <path d='M224 197 L288 197 L282 330 L230 330 Z' fill='url(#glow)'/>
+  <!-- Arms resting -->
+  <path d='M224 215 Q188 240 195 295' stroke='url(#glow)' stroke-width='16' stroke-linecap='round' fill='none'/>
+  <path d='M288 215 Q324 240 317 295' stroke='url(#glow)' stroke-width='16' stroke-linecap='round' fill='none'/>
+  <!-- Legs (seated) -->
+  <path d='M230 330 Q215 365 190 400' stroke='url(#glow)' stroke-width='18' stroke-linecap='round' fill='none'/>
+  <path d='M282 330 Q297 365 322 400' stroke='url(#glow)' stroke-width='18' stroke-linecap='round' fill='none'/>
+  
+  <!-- Posture alignment guide -->
+  <line x1='256' y1='80' x2='256' y2='340' stroke='#34D399' stroke-width='2.5' stroke-dasharray='10 5' opacity='0.5'/>
+  
+  <!-- Green checkmark badge (top right) -->
+  <circle cx='375' cy='135' r='46' fill='#10B981'/>
+  <circle cx='375' cy='135' r='42' fill='none' stroke='white' stroke-width='2' opacity='0.3'/>
+  <path d='M352 135 L368 151 L398 118' stroke='white' stroke-width='9' stroke-linecap='round' stroke-linejoin='round' fill='none'/>
+</svg>

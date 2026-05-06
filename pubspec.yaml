@@ -1,0 +1,71 @@
+name: focusguard
+description: FocusGuard - AI 자세 교정 앱. 카메라로 실시간 자세 분석, Jetson 디바이스 연동, AI 코칭.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+  flutter: '>=3.16.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # 상태 관리
+  flutter_riverpod: ^2.5.1
+  riverpod_annotation: ^2.3.5
+
+  # Firebase
+  firebase_core: ^2.27.0
+  firebase_auth: ^4.17.0
+  cloud_firestore: ^4.15.0
+  google_sign_in: ^6.2.1
+
+  # 카메라 & ML
+
+  # 네트워크
+  web_socket_channel: ^2.4.0
+  http: ^1.2.1
+
+  # UI
+  fl_chart: ^0.68.0
+  flutter_local_notifications: ^17.0.0
+  share_plus: ^7.2.2
+
+  # 유틸리티
+  shared_preferences: ^2.2.3
+  intl: ^0.19.0
+  uuid: ^4.3.3
+  path_provider: ^2.1.2
+
+  # 오프라인/네트워크
+  connectivity_plus: ^6.0.3
+
+  # TTS
+  flutter_tts: ^3.8.5
+
+  # URL 열기
+  url_launcher: ^6.2.5
+
+  # 아이콘
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.1
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon.png"
+  adaptive_icon_background: "#064E3B"
+  adaptive_icon_foreground: "assets/icon.png"
+  riverpod_generator: ^2.4.0
+  build_runner: ^2.4.9
+
+flutter:
+  uses-material-design: true

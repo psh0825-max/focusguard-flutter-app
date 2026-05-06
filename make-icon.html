@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html><body>
+<canvas id="c" width="512" height="512"></canvas>
+<script>
+const c = document.getElementById('c');
+const ctx = c.getContext('2d');
+
+// Background gradient
+const bg = ctx.createLinearGradient(0, 0, 512, 512);
+bg.addColorStop(0, '#064E3B');
+bg.addColorStop(1, '#10B981');
+ctx.fillStyle = bg;
+
+// Rounded rect
+ctx.beginPath();
+ctx.roundRect(0, 0, 512, 512, 108);
+ctx.fill();
+
+// Shield
+ctx.beginPath();
+ctx.moveTo(256, 80);
+ctx.lineTo(380, 140);
+ctx.quadraticCurveTo(380, 320, 256, 430);
+ctx.quadraticCurveTo(132, 320, 132, 140);
+ctx.closePath();
+ctx.fillStyle = 'rgba(52, 211, 153, 0.25)';
+ctx.fill();
+ctx.strokeStyle = '#34D399';
+ctx.lineWidth = 3;
+ctx.stroke();
+
+// Spine vertebrae
+const spineY = [140, 195, 245, 290, 330];
+const spineR = [22, 18, 16, 14, 12];
+ctx.fillStyle = '#ECFDF5';
+spineY.forEach((y, i) => {
+  ctx.beginPath();
+  ctx.arc(256, y, spineR[i], 0, Math.PI * 2);
+  ctx.fill();
+});
+
+// Checkmark
+ctx.beginPath();
+ctx.moveTo(310, 175);
+ctx.lineTo(340, 205);
+ctx.lineTo(390, 135);
+ctx.strokeStyle = '#34D399';
+ctx.lineWidth = 10;
+ctx.lineCap = 'round';
+ctx.lineJoin = 'round';
+ctx.stroke();
+
+// Focus ring
+ctx.beginPath();
+ctx.arc(256, 256, 160, 0, Math.PI * 2);
+ctx.strokeStyle = 'rgba(52, 211, 153, 0.3)';
+ctx.lineWidth = 3;
+ctx.setLineDash([20, 10]);
+ctx.stroke();
+
+// Download
+const a = document.createElement('a');
+a.href = c.toDataURL('image/png');
+a.download = 'icon.png';
+a.textContent = 'Download Icon (512x512)';
+document.body.appendChild(a);
+</script>
+</body></html>
